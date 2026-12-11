@@ -1269,10 +1269,6 @@ body[data-page="caller"] .brand img { width: 120px; }
 body[data-page="caller"] .institution small { display: none; }
 body[data-page="caller"] .avatar { width: 28px; height: 28px; }
 body[data-page="caller"] .top-actions { gap: 8px; }
-body[data-page="caller"] .app-layout { grid-template-columns: 180px minmax(0,1fr); margin-top: 0; padding: 0 12px 0 0; gap: 12px; }
-body[data-page="caller"] .sidebar { top: 0; min-height: calc(100vh - 52px); }
-body[data-page="caller"] nav a { padding: 10px; gap: 8px; min-height: 40px; }
-body[data-page="caller"] .nav-icon { width: 20px; height: 20px; }
 body[data-page="caller"] .breadcrumb-bar { display: none; }
 body[data-page="caller"] #campaign-context { flex-wrap: wrap; gap: 8px; padding: 10px 0; border: 0; background: transparent; }
 body[data-page="caller"] #campaign-context > small,
@@ -1328,8 +1324,6 @@ body[data-page="caller"] #my-callbacks { padding: 12px 14px; margin-top: 12px; }
   body[data-page="caller"] .institution { display: none; }
 }
 @media (max-width: 760px) {
-  body[data-page="caller"] .app-layout { display: block; padding: 0 12px; }
-  body[data-page="caller"] .sidebar { min-height: 0; }
   body[data-page="caller"] .topbar { height: auto; padding: 10px 12px; grid-template-columns: 1fr; }
   body[data-page="caller"] .top-actions { grid-column: auto; justify-content: start; }
   body[data-page="caller"] #campaign-context > label { flex: 1 1 150px; }
@@ -1584,13 +1578,6 @@ body[data-page="setup"] #campaign-context small { display:none; }
 
 /* Caller stage layouts follow the supplied briefing / conversation / wrap-up screens. */
 body.compact-workspace[data-page="caller"] .topbar { height:48px; }
-body.compact-workspace[data-page="caller"] .app-layout { grid-template-columns:52px minmax(0,1fr); max-width:none; gap:12px; }
-body.compact-workspace[data-page="caller"] .sidebar { min-height:calc(100dvh - 48px); padding:8px 4px; }
-body.compact-workspace[data-page="caller"] .sidebar .nav-label,
-body.compact-workspace[data-page="caller"] .sidebar-bottom { display:none; }
-body.compact-workspace[data-page="caller"] nav a { min-height:38px; padding:8px; justify-content:center; }
-body.compact-workspace[data-page="caller"] nav a span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-body.compact-workspace[data-page="caller"] nav a.active { background:#ffffff1c; border-radius:4px; }
 body.compact-workspace[data-page="caller"] #caller-context-actions { flex-basis:auto; }
 .compact-workspace .caller-layout[data-stage="during"] { grid-template-columns:minmax(280px,1fr) minmax(340px,.9fr) 280px; }
 .compact-workspace .caller-layout[data-stage="during"].task-closed { grid-template-columns:minmax(0,1fr) 280px; }
@@ -1643,9 +1630,6 @@ body.compact-workspace[data-page="caller"] #caller-context-actions { flex-basis:
 }
 @media (max-width:760px) {
   body.compact-workspace[data-page="caller"] .topbar { height:auto; }
-  body.compact-workspace[data-page="caller"] .app-layout { display:block; padding:0 10px; }
-  body.compact-workspace[data-page="caller"] .sidebar { min-height:0; }
-  body.compact-workspace[data-page="caller"] nav a span { position:static; width:auto; height:auto; clip-path:none; }
   .compact-workspace .caller-layout[data-stage="before"],
   .compact-workspace .caller-layout[data-stage="after"],
   .compact-workspace .caller-reference #profile-summary { display:flex; flex-direction:column; }
